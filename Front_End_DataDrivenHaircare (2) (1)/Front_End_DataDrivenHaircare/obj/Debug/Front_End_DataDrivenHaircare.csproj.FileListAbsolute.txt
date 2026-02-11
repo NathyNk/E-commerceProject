@@ -1,0 +1,177 @@
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\Front_End_DataDrivenHaircare.dll.config
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\Front_End_DataDrivenHaircare.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\Front_End_DataDrivenHaircare.pdb
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\csc.exe
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\csc.exe.config
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\csc.rsp
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\csi.exe
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\csi.exe.config
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\csi.rsp
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.AppContext.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Console.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.IO.Compression.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Net.Http.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Net.Sockets.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.ValueTuple.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Xml.XPath.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\vbc.exe
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\vbc.exe.config
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\vbc.rsp
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\VBCSCompiler.exe
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.csproj.AssemblyReference.cache
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.csproj.CoreCompileInputs.cache
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.csproj.CopyComplete
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.dll
+C:\Users\sinqo\source\repos\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.pdb
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\Front_End_DataDrivenHaircare.dll.config
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\Front_End_DataDrivenHaircare.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\Front_End_DataDrivenHaircare.pdb
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\csc.exe
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\csc.exe.config
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\csc.rsp
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\csi.exe
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\csi.exe.config
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\csi.rsp
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.AppContext.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Console.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.IO.Compression.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Net.Http.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Net.Sockets.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.ValueTuple.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Xml.XPath.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\vbc.exe
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\vbc.exe.config
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\vbc.rsp
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\VBCSCompiler.exe
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.csproj.AssemblyReference.cache
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.csproj.CoreCompileInputs.cache
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.csproj.CopyComplete
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.dll
+C:\Users\sinqo\Downloads\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.pdb
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\Front_End_DataDrivenHaircare.dll.config
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\Front_End_DataDrivenHaircare.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\Front_End_DataDrivenHaircare.pdb
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\csc.exe
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\csc.exe.config
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\csc.rsp
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\csi.exe
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\csi.exe.config
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\csi.rsp
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.AppContext.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Console.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.IO.Compression.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Net.Http.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Net.Sockets.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.ValueTuple.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Xml.XPath.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\vbc.exe
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\vbc.exe.config
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\vbc.rsp
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\VBCSCompiler.exe
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.csproj.AssemblyReference.cache
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.csproj.CoreCompileInputs.cache
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.csproj.CopyComplete
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.dll
+C:\Users\LORRAINE TSAKANI\Downloads\Front_End_DataDrivenHaircare (2) (1)\Front_End_DataDrivenHaircare\obj\Debug\Front_End_DataDrivenHaircare.pdb

@@ -1,0 +1,279 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="GroupProject.master.cs" Inherits="Front_End_DataDrivenHaircare.GroupProject" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <meta charset="utf-8" />
+
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="" name="keywords" />
+    <meta content="" name="description" />
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Poppins:wght@200;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+
+    <style>
+        .image {
+            width: 300px;
+            height: 300px;
+        }
+    </style>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <!--Navigation Bar starts-->
+        <asp:Panel ID="homeNav" runat="server" Visible="true">
+            <div class="container-fluid sticky-top">
+                <div class="container">
+                    <nav class="navbar navbar-expand-lg navbar-light p-0">
+                        <a href="index.html" class="navbar-brand">
+                            <h2 class="text-white">Data Driven Haircare</h2>
+                        </a>
+                        <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+                            data-bs-target="#navbarCollapse">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarCollapse">
+                            <div class="navbar-nav ms-auto">
+                                <a href="Home.aspx" class="nav-item nav-link active">Home</a>
+                                <a href="about.aspx" class="nav-item nav-link">About</a>
+                                <a href="products.aspx" class="nav-item nav-link">Products</a>
+                                <a href="contact.aspx" class="nav-item nav-link">Contact</a>
+                                <a href="Login.aspx" class="nav-item nav-link">Login</a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </asp:Panel>
+
+        <!--Login In Nav starts-->
+        <asp:Panel ID="login" runat="server" Visible="false">
+
+            <div class="container-fluid sticky-top">
+                <div class="container">
+                    <nav class="navbar navbar-expand-lg navbar-light p-0">
+                        <a href="index.html" class="navbar-brand">
+                            <h2 class="text-white">Data Driven Haircare</h2>
+                        </a>
+                        <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+                            data-bs-target="#navbarCollapse">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarCollapse">
+                            <div class="navbar-nav ms-auto">
+                                <a href="Home.aspx" class="nav-item nav-link active">Login</a>
+                                <a href="about.aspx" class="nav-item nav-link">About</a>
+                                <a href="products.aspx" class="nav-item nav-link">Products</a>
+
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+
+        </asp:Panel>
+        <!--Login In Nav ends-->
+
+        <!--Logged in user navigation-->
+        <asp:Panel ID="user" runat="server" Visible="false">
+            <div class="container-fluid bg-primary sticky-top">
+                <div class="container">
+                    <nav class="navbar navbar-expand-lg navbar-light p-0">
+                        <a href="#" class="navbar-brand">
+                            <h2 class="text-white">Data Driven Haircare</h2>
+                        </a>
+                        <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+                            data-bs-target="#navbarCollapse">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarCollapse">
+                            <div class="navbar-nav ms-auto">
+                                <a href="Cart.aspx" class="nav-item nav-link active">Cart</a>
+                                <a href="Conditioner.aspx" class="nav-item nav-link active">Conditioner</a>
+                                <a href="Shampoo.aspx" class="nav-item nav-link active">Shampoo</a>
+                                <a href="Spray.aspx" class="nav-item nav-link active">Hair Spray</a>
+                                <a href="Oil.aspx" class="nav-item nav-link active">Hair Oil</a>
+                                <a href="Low_V.aspx" class="nav-item nav-link active">Volume</a>
+                                <a href="High_P.aspx" class="nav-item nav-link active">Porosity</a>
+                            </div>
+                        </div>
+
+                        
+                    </nav>
+                    <div id="loggedInUser" runat="server" style="text-align:end" >
+
+                        </div>
+                </div>
+            </div>
+        </asp:Panel>
+        <!--Navigation ends-->
+
+        <!-- Hero Start -->
+        <asp:Panel ID="home" runat="server" Visible="true">
+            <div visible="true">
+                <div class="container-fluid bg-primary hero-header mb-5">
+
+                    <div style="text-align: center;">
+                        <h3 class="fw-light text-white animated slideInRight">Natural & Organic</h3>
+                        <h1 class="display-4 text-white animated slideInRight">Hair <span class="fw-light text-dark">Products</span> For Healthy Hair</h1>
+                        <p class="text-white mb-4 animated slideInRight">Empowering your hair through digital tech.</p>
+                        <a href="Login.aspx" class="btn btn-dark py-2 px-4 me-3 animated slideInRight">Shop Now</a>
+                        <a href="Contact.aspx" class="btn btn-outline-dark py-2 px-4 animated slideInRight">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </asp:Panel>
+
+        <!--For Questioner-->
+        <asp:Panel ID="Questioner" runat="server" Visible="false">
+            <div class="container-fluid bg-primary hero-header mb-5">
+                <div class="row g-5 align-items-center">
+                    <div class="text-center text-lg-start">
+                        <h2 style="text-align: center;">Hair Questioner</h2>
+                    </div>
+                </div>
+            </div>
+        </asp:Panel>
+        <!--For login-->
+        <asp:Panel ID="loginHero" runat="server" Visible="false">
+            <div class="container-fluid bg-primary hero-header mb-5">
+                <div class="row g-5 align-items-center">
+                    <div class="text-center text-lg-start">
+                        <h2 style="text-align: center;">Login</h2>
+                    </div>
+                </div>
+            </div>
+        </asp:Panel>
+
+        <!--For register-->
+        <asp:Panel ID="regHero" runat="server" Visible="false">
+            <div>
+                <div class="container-fluid bg-primary hero-header mb-5">
+                    <div style="text-align: center;">
+                        <h1 class="display-4 text-white animated slideInRight">REGISTER</h1>
+                    </div>
+                </div>
+            </div>
+        </asp:Panel>
+
+        <!--For registered user-->
+        <asp:Panel ID="regUser" runat="server" Visible="false">
+            <div class="container-fluid hero-header bg-primary mb-5">
+                <div class="container text-center">
+                    <h1 class="display-4 text-white mb-3 animated slideInDown">Products</h1>
+                </div>
+            </div>
+        </asp:Panel>
+
+        <!-- Hero End -->
+
+
+
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+        <!--Footer Starts-->
+        <!--Normal footer-->
+        <div class="container-fluid bg-white footer">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <!--place the logo-->
+                    <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
+                        <img class="image" src="img/logo.jpg" />
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.1s">
+                        <a href="index.html" class="d-inline-block mb-3">
+                            <h1 class="textColour">Hairnic</h1>
+                        </a>
+                        <p class="mb-0">
+                            Strong and beautiful hair for everyone 
+                        empowered by technology through Data Driven Hair Care.
+                        </p>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.3s">
+                        <h5 class="mb-4">Get In Touch</h5>
+                        <p><i class="fa fa-map-marker-alt me-3"></i>123 Street, Johannesburg, SA</p>
+                        <p><i class="fa fa-phone-alt me-3"></i>+011 345 67890</p>
+                        <p><i class="fa fa-envelope me-3"></i>info@DataDriven.com</p>
+
+                        <div class="d-flex pt-2">
+                            <a class="btn btn-square btn-outline-primary me-1" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-square btn-outline-primary me-1" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-square btn-outline-primary me-1" href="#"><i class="fab fa-instagram"></i></a>
+                            <a class="btn btn-square btn-outline-primary me-1" href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+
+                    <!--For Home Page-->
+
+                    <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
+                        <h5 class="mb-4">Popular Link</h5>
+                        <a class="btn btn-link" href="#">About Us</a>
+                        <a class="btn btn-link" href="#">Contact Us</a>
+                        <asp:Panel ID="loginReg" runat="server" Visible="false">
+                            <a class="btn btn-link" href="#">Privacy Policy</a>
+                            <a class="btn btn-link" href="#">Terms & Condition</a>
+                            <a class="btn btn-link" href="#">Career</a>
+                        </asp:Panel>
+                    </div>
+
+                    <!--Ends-->
+
+                </div>
+            </div>
+        </div>
+
+        <div class="container wow fadeIn" data-wow-delay="0.1s">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a class="border-bottom" href="#">Data Driven Haircare</a>, All Right Reserved.
+
+                        <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                        Designed By <a class="border-bottom" href="https://htmlcodex.com">HTML Codex</a>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <div class="footer-menu">
+                            <a href="Home.aspx">Home</a>
+                            <a href="Cookies.aspx">Cookies</a>
+                            <a href="Help.aspx">Help</a>
+                            <a href="FAQ.aspx">FAQs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Footer ends-->
+    </form>
+</body>
+</html>

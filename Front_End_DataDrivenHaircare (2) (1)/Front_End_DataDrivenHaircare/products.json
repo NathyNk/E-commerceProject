@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "name": "TRESemmé Flawless Curls oil",
+    "price": 245,
+    "image": "https://cdn.sanity.io/images/4nopozul/tresemme-staging-us/401c4034dbc8599071c44f36353fe94330aee7f1-2880x2880.png?w=800&h=800&fit=fill&auto=format&q=80&bg=fff"
+
+  },
+  {
+    "id": 2,
+    "name": "Loreal Elvive Extraordinary oil",
+    "price": 205,
+    "image": "https://www.byrdie.com/thmb/6SdzVuWosUCz_RH1LPI0tjG56vo=/fit-in/1500x1000/filters:no_upscale():max_bytes(150000):strip_icc()/loral-paris-elvive-extraordinary-oil-deep-nourishing-treatment-7d364ff41bd24786b5144b14678d5e74.jpg"
+
+  },
+  {
+    "id": 3,
+    "name": "KayPro Curl spray",
+    "price": 106,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeN4vy_7aGaaU7KF2zajsOpfjXSxZkZx4Mfw&s"
+
+  },
+  {
+    "id": 4,
+    "name": "Black Castor oil",
+    "price": 83,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFyhMLtO5DE3elHL14jpOrEeKVkA2lz-aYow&s"
+
+  },
+  {
+    "id": 5,
+    "name": "Afri'pure Argan oil",
+    "price": 147,
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRvLMjUgx58lgu54EQty8_7AOM5bvj2F7SNyTAPgj9PiAM2B-p3IPISTOjUT0ROnElNxOyFgX5OImgEB75uzhn9Jd57PNxr3HJJ5h6Q8B29hzYtKQuLXUns&usqp=CAE"
+
+  },
+  {
+    "id": 6,
+    "name": "Dainty shampoo",
+    "price": 75,
+    "image": "https://www.hairhousewarehouse.co.za/wp-content/uploads/2021/06/18025.jpg"
+
+  },
+  {
+    "id": 8,
+    "name": "TRESemme condtioner",
+    "price": 45,
+    "image": "https://media6.ppl-media.com/mediafiles/ecomm/misc/1630070098_tresemme-smooth-and-shine-conditioner-190-ml1_2_display_1609827767_9b24e754.jpg"
+
+  },
+
+  {
+    "id": 9,
+    "name": "Perfect Choice spray",
+    "price": 45,
+    "image": "https://i0.wp.com/www.best-before.co.za/wp-content/uploads/2023/07/6004031004475.jpg?fit=800%2C800&ssl=1"
+
+  },
+  {
+    "id": 10,
+    "name": "Loreal Elvive shampoo",
+    "price": 50,
+    "image": "https://stylecaster.com/wp-content/uploads/2020/02/loreal-elvive-shampoo-amazon.jpg"
+
+  },
+  {
+    "id": 11,
+    "name": "KayPro Curl spray",
+    "price": 106,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeN4vy_7aGaaU7KF2zajsOpfjXSxZkZx4Mfw&s"
+
+  },
+  {
+    "id": 12,
+    "name": "Black Castor oil",
+    "price": 80,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFyhMLtO5DE3elHL14jpOrEeKVkA2lz-aYow&s"
+
+  },
+  {
+    "id": 13,
+    "name": "pure Argan oil",
+    "price": 150,
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRvLMjUgx58lgu54EQty8_7AOM5bvj2F7SNyTAPgj9PiAM2B-p3IPISTOjUT0ROnElNxOyFgX5OImgEB75uzhn9Jd57PNxr3HJJ5h6Q8B29hzYtKQuLXUns&usqp=CAE"
+
+  }
+]

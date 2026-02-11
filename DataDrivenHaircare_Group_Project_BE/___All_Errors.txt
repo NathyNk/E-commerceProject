@@ -1,0 +1,6 @@
+CorrelationId: 2580d25b-b30b-4e70-86ab-5d241addbce6
+UTC DateTime: 02/11/2026 15:28:46
+
+The following files/folders have not been downloaded
+0. DataDrivenHaircare_Group_Project_BE/DataDrivenHaircare_Group_Project_BE/obj/Debug/DataDrivenHaircare_Group_Project_BE.csproj.CopyComplete
+1. DataDrivenHaircare_Group_Project_BE/DataDrivenHaircare_Group_Project_BE/GPDatabase.cs

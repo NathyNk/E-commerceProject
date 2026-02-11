@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/DataDrivenHaircare_Group_Project_BE" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/DataDrivenHaircare_Group_Project_BE" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="Customer">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="C_Email" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="C_Id" type="xs:int" />
+      <xs:element minOccurs="0" name="C_Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="C_Password" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="C_Surname" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DOB" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Invoices" nillable="true" type="tns:ArrayOfInvoice" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Customer" nillable="true" type="tns:Customer" />
+  <xs:complexType name="ArrayOfInvoice">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Invoice" nillable="true" type="tns:Invoice" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfInvoice" nillable="true" type="tns:ArrayOfInvoice" />
+  <xs:complexType name="Invoice">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="C_ID" type="xs:int" />
+      <xs:element minOccurs="0" name="Customer" nillable="true" type="tns:Customer" />
+      <xs:element minOccurs="0" name="Invoice_Date" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Invoice_Id" type="xs:int" />
+      <xs:element minOccurs="0" name="S_ID" type="xs:int" />
+      <xs:element minOccurs="0" name="Shipping" nillable="true" type="tns:Shipping" />
+      <xs:element minOccurs="0" name="Total" type="xs:decimal" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Invoice" nillable="true" type="tns:Invoice" />
+  <xs:complexType name="Shipping">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="City" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Code" type="xs:int" />
+      <xs:element minOccurs="0" name="Invoices" nillable="true" type="tns:ArrayOfInvoice" />
+      <xs:element minOccurs="0" name="Province" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="S_Id" type="xs:int" />
+      <xs:element minOccurs="0" name="Street_No" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Shipping" nillable="true" type="tns:Shipping" />
+  <xs:complexType name="Emp">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Emp_Email" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Emp_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Emp_Password" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Emp_Surname" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Emp_Title" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Emp" nillable="true" type="tns:Emp" />
+  <xs:complexType name="ArrayOfProduct">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Product" nillable="true" type="tns:Product" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfProduct" nillable="true" type="tns:ArrayOfProduct" />
+  <xs:complexType name="Product">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="P_Category" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="P_Description" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="P_Id" type="xs:int" />
+      <xs:element minOccurs="0" name="P_Image" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="P_Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="P_Porosity" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="P_Price" type="xs:decimal" />
+      <xs:element minOccurs="0" name="P_Quantity" type="xs:int" />
+      <xs:element minOccurs="0" name="P_Volume" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Product" nillable="true" type="tns:Product" />
+</xs:schema>
